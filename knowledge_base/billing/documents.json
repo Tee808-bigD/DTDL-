@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Bill Payment Methods",
+    "content": "DTDL offers multiple bill payment methods for customer convenience:\n1. Online Payment: Pay via the DTDL app or website using credit/debit cards, UPI, net banking\n2. Auto-Pay: Set up automatic payment from your bank account or credit card\n3. Cash Payment: Visit any DTDL store or authorized payment center\n4. Phone Banking: Call 121 from your DTDL number to pay via IVR\n5. SMS Payment: Send PAY to 121 from your registered number\nPayment due date is 15 days from bill generation. Late payment charges: Rs. 50 or 1% of outstanding amount, whichever is higher.\nIf you face payment issues, check: sufficient balance, card validity, UPI limit, network connectivity.",
+    "source": "DTDL Billing FAQ"
+  },
+  {
+    "title": "Bill Dispute Resolution",
+    "content": "To dispute a bill charge:\n1. Log into the DTDL app and go to 'Bill History'\n2. Select the bill you want to dispute and click 'Raise Dispute'\n3. Select the disputed item and provide reason\n4. Upload supporting documents if any\n5. Submit the dispute - you will get a ticket number\nDispute resolution timeline: 7-10 business days. You will receive SMS/email updates.\nCommon disputes: incorrect data charges, roaming charges, subscription charges, promotional credits not applied.\nIf not resolved, escalate to nodal officer via email: nodal.officer@dtdl.com",
+    "source": "DTDL Billing Policy"
+  },
+  {
+    "title": "Plan Upgrade and Downgrade",
+    "content": "Changing your DTDL plan:\nUpgrade: Instant activation, prorated charges for current billing cycle. No fees.\nDowngrade: Effective next billing cycle. Current plan benefits continue until cycle end.\nHow to change: DTDL app > Plans > Change Plan, or visit store, or call 121.\nPopular plans: Rs. 299 (1.5GB/day), Rs. 399 (2GB/day + OTT), Rs. 599 (3GB/day + Premium OTT), Rs. 799 (Unlimited + Family).\nFamily plans: Add up to 4 connections at 20% discount per additional line.",
+    "source": "DTDL Plan Guide"
+  },
+  {
+    "title": "International Roaming Billing",
+    "content": "International Roaming charges:\n- Voice calls: Rs. 15-50 per minute depending on country\n- Data: Rs. 10-20 per MB\n- SMS: Rs. 5-15 per message\nActivate roaming: DTDL app > Services > International Roaming, or call 121 before travel.\nRoaming packs available: Rs. 599 (1GB, 7 days), Rs. 1499 (3GB, 14 days), Rs. 2999 (5GB, 30 days).\nBill shock protection: Daily cap at Rs. 2000 for data. You will receive SMS alerts at 50%, 80%, 100% usage.\nTo avoid high bills, use Wi-Fi, download offline maps, disable auto-sync.",
+    "source": "DTDL Roaming Guide"
+  }
+]

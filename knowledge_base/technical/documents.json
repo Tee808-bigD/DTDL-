@@ -1,0 +1,22 @@
+[
+  {
+    "title": "No Signal or Network Issues",
+    "content": "If you have no signal or network issues:\n1. Check if your area has coverage: DTDL app > Network Coverage Map\n2. Restart your phone - this resolves 60% of issues\n3. Check SIM card is properly inserted\n4. Try manual network selection: Settings > Mobile Networks > Network Operators\n5. Check for network outages in your area\n6. Reset network settings if issue persists\nCoverage issues: DTDL has 99.4% population coverage. Report dead zones via app.\n4G/5G not working: Ensure your device supports the band, check APN settings (dtdl.internet), enable mobile data.\nSlow speeds: Check data usage limit, network congestion, device storage, background apps.",
+    "source": "DTDL Technical Support"
+  },
+  {
+    "title": "Internet Speed Issues",
+    "content": "Troubleshooting slow internet:\n1. Run speed test: fast.com or speedtest.net\n2. Check data limit: DTDL app > Data Usage\n3. Close background apps consuming data\n4. Clear browser cache and cookies\n5. Try different times (avoid peak hours 7-10 PM)\n6. Check if VPN is active (can reduce speed)\n7. Update phone OS and apps\nExpected speeds: 4G up to 50 Mbps, 5G up to 300 Mbps. Actual speeds vary by location, device, network load.\nIf consistently below 10 Mbps on 4G, report via app or call 121.\nData throttling: After daily limit, speed reduces to 64 Kbps. Upgrade plan or buy data add-on.",
+    "source": "DTDL Network Guide"
+  },
+  {
+    "title": "SIM Card Issues",
+    "content": "SIM card problems and solutions:\nSIM not detected: Clean SIM contacts, reinsert, try in another phone. If still not detected, SIM may be damaged.\nSIM blocked (PUK): Enter PUK code from SIM card packet or call 121 from another number. After 10 wrong attempts, SIM is permanently blocked.\nLost SIM: Block immediately via DTDL app or call 121. Get replacement at store with ID proof (Rs. 25 fee). Number remains same.\nSIM upgrade (3G to 4G/5G): Free upgrade at store. Bring ID proof. Process takes 15 minutes.\nSIM swap fraud: If you receive unexpected SIM swap SMS, immediately call 121 and report fraud.",
+    "source": "DTDL SIM Support"
+  },
+  {
+    "title": "Device Compatibility and APN Settings",
+    "content": "APN Settings for DTDL:\nName: DTDL Internet\nAPN: dtdl.internet\nProxy: Not set\nPort: Not set\nUsername: Not set\nPassword: Not set\nMCC: 404\nMNC: 10\nAPN Type: default,supl\nAPN Protocol: IPv4/IPv6\nDevice compatibility: Most unlocked phones work. Check compatibility at dtdl.com/devices.\n5G devices: Requires 5G-enabled phone with n78 band support. List of supported devices on website.\nVoLTE: Required for HD voice calls. Enable in settings. Most modern phones support this.",
+    "source": "DTDL Device Guide"
+  }
+]
